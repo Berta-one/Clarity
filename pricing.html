@@ -6,14 +6,18 @@
     <title>Pricing - Berta1Clarity</title>
     <meta name="description" content="Choose your Berta1Clarity plan. Free forever with optional upgrades for cloud sync and team features.">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-RYJ3YP640Y"></script>
+    <!-- PlainConsent v2 — https://plainconsent.berta.one/v2/ -->
+    <link rel="stylesheet" href="https://plainconsent.berta.one/v2/plainconsent.css" />
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-RYJ3YP640Y');
+      window.plainConsentConfig = {
+        storageKey: "clarity-berta-consent",
+        googleAnalyticsId: "G-RYJ3YP640Y",
+        respectPrivacySignals: true,
+        categories: { analytics: true, advertising: false, error_monitoring: false },
+        projectUrl: "https://plainconsent.berta.one"
+      };
     </script>
+    <script src="https://plainconsent.berta.one/v2/plainconsent.js" defer></script>
 
     <meta name="theme-color" content="#e8c547">
     <link rel="manifest" href="manifest.json">
